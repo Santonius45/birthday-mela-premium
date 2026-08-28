@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17131f">
+  <meta name="description" content="A little birthday surprise for Mela.">
+  <title>For Mela — Happy Birthday 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="particles" class="particles" aria-hidden="true"></div>
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span class="topbar-mark">Untuk Kak Mela </span>
+    <button id="musicToggle" class="music-toggle" type="button" aria-label="Putar atau jeda musik">
+      <span id="musicIcon">♫</span>
+      <span id="musicLabel">Music</span>
+    </button>
+  </header>
+
+  <main>
+    <section id="welcome" class="screen hero-section">
+      <div class="hero-content reveal">
+        <div class="eyebrow">A little something, made for you</div>
+        <h1>Mela,<br><span>This is for you.</span></h1>
+        <p class="hero-subtitle">Untuk kamu, di hari yang istimewa ini.<br></p>
+        <button id="openSurprise" class="primary-btn" type="button">
+          <span>Mulai Kejutan</span><span>→</span>
+        </button>
+        <p class="tiny-note"></p>
+      </div>
+    </section>
+
+    <section id="birthday" class="section birthday-section">
+      <div class="section-inner center reveal">
+        <div class="kicker">Today is about you</div>
+        <div class="cake-hero" aria-hidden="true">🎂</div>
+        <h2>Happy Birthday,<br><span>Kak Mela.</span></h2>
+        <p class="lead">Satu tahun lagi, satu bab baru. Semoga halaman-halaman berikutnya dipenuhi cerita yang membuatmu bahagia.</p>
+      </div>
+    </section>
+
+    <section id="message" class="section">
+      <div class="section-inner narrow">
+        <div class="kicker">A little message</div>
+        <div class="letter-card reveal">
+          <div class="letter-top"></div>
+          <h2>Untuk Kak Mela</h2>
+          <p>Selamat ulang tahun, Kak.</p>
+          <p>Semoga tahun ini membawa lebih banyak hal yang membuatmu tersenyum tanpa alasan, lebih banyak orang yang tulus menemanimu, dan lebih banyak momen yang nantinya akan kamu kenang dengan senyum yang sama.</p>
+          <p>Kalau ada banyak hal yang belum tercapai, nggak apa-apa. Pelan-pelan saja. Kamu nggak harus menyelesaikan semuanya hari ini.</p>
+          <p>Hari ini, rayakan dulu dirimu. Kamu sudah sampai sejauh ini, dan itu sendiri adalah sesuatu yang layak dirayakan.</p>
+          <p class="signature">— With the best wishes, always </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="memories" class="section memories-section">
+      <div class="section-inner">
+        <div class="kicker">Little memories</div>
+        <h2 class="section-title">Some moments<br><em>worth keeping.</em></h2>
+        <div class="memory-grid">
+          <figure class="memory-card memory-photo photo-1 reveal">
+            <img src="assets/images/11.jpeg" alt="Mela — memory photo 1">
+            
+          </figure>
+
+          <figure class="memory-card memory-photo photo-2 reveal">
+            <img src="assets/images/111.jpeg" alt="Mela — memory photo 2">
+          </figure>
+
+          <figure class="memory-card memory-video video-1 reveal">
+            <div class="video-wrap">
+              <video class="memory-video-player" muted autoplay loop playsinline preload="metadata" controls
+                     poster="assets/images/11.jpeg"
+                     aria-label="Mela — memory video 1">
+                <source src="assets/images/11.mp4" type="video/mp4">
+              </video>
+              <span class="video-badge">▶ memory video 01</span>
+            </div>
+          </figure>
+
+          <figure class="memory-card memory-video video-2 reveal">
+            <div class="video-wrap">
+              <video class="memory-video-player" muted autoplay loop playsinline preload="metadata" controls
+                     poster="assets/images/111.jpeg"
+                     aria-label="Mela — memory video 2">
+                <source src="assets/images/111.mp4" type="video/mp4">
+              </video>
+              <span class="video-badge">▶ memory video 02</span>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="wish" class="section wish-section">
+      <div class="section-inner center">
+        <div class="kicker">Before we continue</div>
+        <h2 class="section-title">Make a wish, Kak Mela.</h2>
+        <p class="lead">Tutup mata sebentar. Pikirkan satu hal yang paling kamu inginkan tahun ini.<br>Jangan kasih tahu siapa-siapa. Termasuk aku.</p>
+        <div class="birthday-cake reveal" aria-label="Birthday cake">
+          <div class="flame" aria-hidden="true"></div>
+          <div class="candle"></div>
+          <div class="cake-top"></div>
+          <div class="cake-body"></div>
+          <div class="plate"></div>
+        </div>
+        <button id="wishBtn" class="secondary-btn" type="button">Blow the Candle 🕯️</button>
+        <p id="wishStatus" class="status-text" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="finalMessage" class="section final-message-section">
+      <div class="section-inner center narrow">
+        <div class="kicker">One more thing</div>
+        <div class="heart-mark">♡</div>
+        <h2>I hope your wish<br>comes true.</h2>
+        <p class="lead">Semoga bab baru ini memberimu lebih banyak bahagia, lebih banyak tawa, dan lebih banyak alasan untuk bangga pada dirimu sendiri.</p>
+        <button id="giftStart" class="primary-btn" type="button">
+          <span>Tunggu... Ada Satu Lagi</span><span>🎁</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="giftSection" class="section gift-section">
+      <div class="section-inner center">
+        <div class="kicker">The final surprise</div>
+        <h2 id="giftTitle" class="section-title">Aku punya sesuatu untukmu.</h2>
+        <p id="giftHint" class="lead">Harusnya ini yang terakhir... kan? 😏</p>
+
+        <div class="gift-stage">
+          <button id="giftBox" class="gift-box" type="button" aria-label="Open gift">
+            <span class="gift-lid"></span>
+            <span class="gift-ribbon-v"></span>
+            <span class="gift-ribbon-h"></span>
+            <span class="gift-body"></span>
+            <span class="gift-bow bow-left"></span>
+            <span class="gift-bow bow-right"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="voiceSection" class="section voice-section">
+      <div class="voice-overlay"></div>
+      <div class="section-inner center voice-content">
+        <div class="voice-icon">🎙️</div>
+        <div class="kicker">A message, just for you</div>
+        <h2 id="voiceHeading">Satu pesan terakhir untukmu.</h2>
+        <div class="voice-player">
+          <div class="voice-wave" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <p id="voiceStatus">Preparing your message...</p>
+        </div>
+        <div id="voiceSubtitle" class="voice-subtitle" aria-live="polite"></div>
+        <button id="replayVoice" class="secondary-btn" type="button">Replay Voice ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="birthdayMusic" loop preload="auto">
+    <source src="assets/music/1.mp3" type="audio/mpeg">
+  </audio>
+
+  <audio id="voiceAudio" preload="auto">
+  <source src="assets/audio/11.mp3" type="audio/mpeg">
+</audio>
+
+  <script src="js/birthday.js"></script>
+  <script src="js/voice.js"></script>
+  <script src="js/gift.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
